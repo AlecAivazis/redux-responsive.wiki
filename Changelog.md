@@ -1,6 +1,6 @@
 # Changelog
 
-This page will describe various API breaking changes as well as detail the migration path to each version.
+This page describes various API breaking changes as well as detail the migration path to each version.
 
 * Version 2.0
   - `addResponsiveHandlers` was removed (previously deprecated) in favor of `responsiveStoreEnchaner`.
