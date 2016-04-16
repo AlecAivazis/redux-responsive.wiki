@@ -3,7 +3,7 @@
 This page will describe various API breaking changes as well as detail the migration path to each version.
 
 * Version 2.0
-  - `addResponsiveHandlers` was removed (was previously deprecated) in favor of `responsiveStoreEnchaner`. Whereas previously, one would add the event handlers by called `addResponsiveHandler(store)`, now the additional functionaltiy is added to the store through the storeFactory. 
+  - `addResponsiveHandlers` was removed (was previously deprecated) in favor of `responsiveStoreEnchaner`.
   - enhancer factory options are now passed as an object, instead of arguments.
   - Examples:
 ```javascript
