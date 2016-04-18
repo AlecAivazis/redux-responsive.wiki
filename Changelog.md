@@ -26,7 +26,7 @@ import {createResponsiveStoreEnhancer} from 'redux-responsive'
 const store = createStore(
     reducer,
     compose(
-        createResponsiveStoreEnhancer({trottleTime: 400}), // used to be createResponsiveStoreEnhancer(400)
+        createResponsiveStoreEnhancer({throttleTime: 400}), // used to be createResponsiveStoreEnhancer(400)
         applyMiddlewares(middleware1, middleware2)
     )
 )
