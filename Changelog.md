@@ -2,6 +2,9 @@
 
 This page describes various API breaking changes as well as detail the migration path to each version.
 
+* Version 2.1
+  - added StyleSheet higher-order component. See readme for details.
+
 * Version 2.0
   - `addResponsiveHandlers` was removed (previously deprecated) in favor of `responsiveStoreEnchaner`.
   - enhancer factory options are now passed as an object, instead of arguments.
