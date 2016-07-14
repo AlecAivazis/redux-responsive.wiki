@@ -2,6 +2,8 @@
 
 This page describes various API breaking changes as well as detail the migration path to each version.
 
+* Version 2.2
+  - added "orEqual" variations in responsive state to remove coupling across breakpoints (ie, not having to remember "superLarge" comes right after "larger")
 * Version 2.1
   - added StyleSheet higher-order component. See readme for details.
 
