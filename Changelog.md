@@ -2,6 +2,9 @@
 
 This page describes various API breaking changes as well as detail the migration path to each version.
 
+* Version 3.0
+  - Added support for non-react environments by moving the StyleSheet higher-order component to `redux-responsive/react`
+
 * Version 2.2
   - added "orEqual" variations in responsive state to remove coupling across breakpoints (ie, not having to remember "superLarge" comes right after "larger")
 * Version 2.1
