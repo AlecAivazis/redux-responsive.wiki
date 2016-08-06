@@ -1,6 +1,9 @@
 # Changelog
 
-This page describes various API breaking changes as well as detail the migration path to each version.
+This page describes various changes in the API as well as the migration path to each version where applicable. 
+
+* Version 3.1
+  - Added `performanceMode` to store enhancer factory. See documentation for more details. 
 
 * Version 3.0
   - Added support for non-react environments by moving the StyleSheet higher-order component to `redux-responsive/react`. Removed "orEqual" variations to reduce computations when browser is resizing.
