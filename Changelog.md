@@ -7,7 +7,7 @@ This version introduced a number of changes into the codebase resulting in a muc
 experience for the general user as well as adding increased support for adapting the responsive 
 state to fit your particular use case.
 
-### StoreEnchancer
+### StoreEnhancer
 * `calculateStateInitially` is now `calculateInitialState`
 * `performanceMode` is now default (no more throttled handler or associated options)
 
