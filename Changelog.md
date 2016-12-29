@@ -2,6 +2,9 @@
 
 This page describes various changes in the API as well as the migration path to each version where applicable. 
 
+## Version 4.1
+The initial media type can be set with the `initialMediaType` argument to the reducer factory.
+
 ## Version 4.0
 This version introduced a number of changes into the codebase resulting in a much more performant
 experience for the general user as well as adding increased support for adapting the responsive 
